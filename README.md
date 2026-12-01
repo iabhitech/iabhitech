@@ -12,7 +12,7 @@ I'm B.Tech 2023 graduate in Computer Science and Engineering field 🎓 from Raj
 
 Joined Github **8** years ago.
 
-Since then I pushed **310**+ commits, opened **54**+ issues, submitted **1067**+ pull requests, created **2**+ gists and contributed to **19**+ public repositories.
+Since then I pushed **302**+ commits, opened **65**+ issues, submitted **1228**+ pull requests, created **2**+ gists and contributed to **18**+ public repositories.
 
 <!-- Like My Work? -->
 <!-- 
